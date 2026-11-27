@@ -1,0 +1,1558 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Mia Rental Nusa Penida | Scooter Rental</title>
+<meta name="description" content="Explore Nusa Penida with Mia Rental. Book your scooter easily through WhatsApp.">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --primary: #147d67;
+    --dark: #142b27;
+    --light: #f5f8f5;
+    --accent: #e9b968;
+    --muted: #7c8983;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: var(--dark);
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+}
+
+section {
+    padding: 85px 0;
+}
+
+.section-label {
+    color: var(--primary);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 13px;
+}
+
+.section-title {
+    font-size: clamp(27px, 4vw, 39px);
+    font-weight: 800;
+    letter-spacing: -1.2px;
+    line-height: 1.3;
+}
+
+.section-desc {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.btn-primary-custom {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 9px;
+    background: var(--primary);
+    color: white;
+    padding: 14px 25px;
+    border-radius: 50px;
+    font-size: 12px;
+    font-weight: 600;
+    border: none;
+    transition: .3s;
+}
+
+.btn-primary-custom:hover {
+    color: white;
+    background: #0e5e4e;
+    transform: translateY(-3px);
+}
+
+/* NAVBAR */
+
+.navbar {
+    background: rgba(255,255,255,.97);
+    padding: 15px 0;
+    box-shadow: 0 2px 20px rgba(0,0,0,.04);
+}
+
+.navbar-brand {
+    font-size: 21px;
+    font-weight: 800;
+    color: var(--primary) !important;
+    letter-spacing: -1px;
+}
+
+.navbar-brand span {
+    color: var(--dark);
+}
+
+.nav-link {
+    font-size: 12px;
+    font-weight: 500;
+    color: #52635e;
+    margin: 0 10px;
+}
+
+.nav-link:hover {
+    color: var(--primary);
+}
+
+/* LANGUAGE BUTTON */
+
+.language-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 9px 13px;
+    border: 1px solid #e5ebe7;
+    background: white;
+    color: var(--dark);
+    border-radius: 50px;
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.language-btn:hover {
+    background: #e9f4ef;
+    border-color: var(--primary);
+    color: var(--primary);
+}
+
+/* HERO */
+
+.hero {
+    min-height: 680px;
+    display: flex;
+    align-items: center;
+    color: white;
+    background:
+        linear-gradient(90deg, rgba(8,30,26,.85), rgba(8,30,26,.2)),
+        url('https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=2000&q=85') center/cover;
+}
+
+.hero-content {
+    padding-top: 100px;
+    padding-bottom: 75px;
+}
+
+.hero-label {
+    display: inline-block;
+    background: rgba(255,255,255,.15);
+    border: 1px solid rgba(255,255,255,.3);
+    padding: 9px 16px;
+    border-radius: 50px;
+    font-size: 11px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: clamp(40px, 6vw, 70px);
+    font-weight: 800;
+    line-height: 1.18;
+    max-width: 720px;
+    letter-spacing: -2px;
+}
+
+.hero h1 span {
+    color: var(--accent);
+}
+
+.hero p {
+    max-width: 490px;
+    color: rgba(255,255,255,.85);
+    font-size: 13px;
+    line-height: 1.9;
+    margin: 22px 0 28px;
+}
+
+.hero-features {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 23px;
+    margin-top: 38px;
+}
+
+.hero-features span {
+    font-size: 11px;
+}
+
+.hero-features i {
+    color: var(--accent);
+    margin-right: 6px;
+}
+
+/* SCOOTER */
+
+.scooter-section {
+    background: white;
+}
+
+.scooter-card {
+    background: white;
+    border: 1px solid #edf0ed;
+    border-radius: 18px;
+    overflow: hidden;
+    height: 100%;
+    transition: .3s;
+}
+
+.scooter-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 35px rgba(0,0,0,.08);
+}
+
+.scooter-image {
+    width: 100%;
+    height: 205px;
+    object-fit: cover;
+    background: #f0f3f0;
+}
+
+.scooter-content {
+    padding: 22px;
+}
+
+.scooter-content h5 {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 7px;
+}
+
+.scooter-content p {
+    font-size: 11px;
+    color: var(--muted);
+    line-height: 1.7;
+    min-height: 38px;
+}
+
+.scooter-info {
+    display: flex;
+    gap: 15px;
+    margin: 15px 0;
+    color: #687770;
+    font-size: 10px;
+}
+
+.scooter-info i {
+    color: var(--primary);
+    margin-right: 4px;
+}
+
+.scooter-order {
+    display: block;
+    text-align: center;
+    padding: 12px;
+    background: #e9f4ef;
+    color: var(--primary);
+    border-radius: 10px;
+    font-size: 11px;
+    font-weight: 700;
+    transition: .3s;
+}
+
+.scooter-order:hover {
+    background: var(--primary);
+    color: white;
+}
+
+/* ABOUT */
+
+.about-section {
+    background: var(--light);
+}
+
+.about-image {
+    width: 100%;
+    height: 440px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.about-content {
+    padding: 20px 10px 20px 35px;
+}
+
+.about-item {
+    display: flex;
+    gap: 15px;
+    margin-top: 23px;
+}
+
+.about-icon {
+    min-width: 46px;
+    height: 46px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #e1eee8;
+    color: var(--primary);
+    border-radius: 12px;
+    font-size: 20px;
+}
+
+.about-item h6 {
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.about-item p {
+    font-size: 11px;
+    color: var(--muted);
+    line-height: 1.7;
+}
+
+/* BENEFITS */
+
+.benefit-card {
+    height: 100%;
+    padding: 28px 22px;
+    border-radius: 16px;
+    background: white;
+    border: 1px solid #edf0ed;
+    transition: .3s;
+}
+
+.benefit-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(0,0,0,.06);
+}
+
+.benefit-icon {
+    width: 49px;
+    height: 49px;
+    background: #e8f4ef;
+    color: var(--primary);
+    border-radius: 13px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.benefit-card h5 {
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.benefit-card p {
+    font-size: 11px;
+    color: var(--muted);
+    line-height: 1.8;
+    margin: 0;
+}
+
+/* DESTINATION */
+
+.destination-card {
+    position: relative;
+    height: 290px;
+    overflow: hidden;
+    border-radius: 17px;
+}
+
+.destination-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .5s;
+}
+
+.destination-card:hover img {
+    transform: scale(1.08);
+}
+
+.destination-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(transparent, rgba(0,0,0,.75));
+    display: flex;
+    align-items: end;
+    padding: 24px;
+    color: white;
+}
+
+.destination-overlay h5 {
+    font-weight: 700;
+    font-size: 17px;
+}
+
+.destination-overlay p {
+    font-size: 11px;
+    margin: 0;
+    color: rgba(255,255,255,.8);
+}
+
+/* BOOKING */
+
+.booking-section {
+    background: var(--light);
+}
+
+.step-card {
+    padding: 28px 22px;
+    background: white;
+    border-radius: 16px;
+    height: 100%;
+    border: 1px solid #edf0ed;
+}
+
+.step-number {
+    width: 43px;
+    height: 43px;
+    background: var(--primary);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 12px;
+    font-size: 15px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.step-card h5 {
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.step-card p {
+    color: var(--muted);
+    font-size: 11px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+/* FAQ */
+
+.faq-section {
+    background: white;
+}
+
+.accordion-item {
+    border: 1px solid #edf0ed !important;
+    border-radius: 12px !important;
+    margin-bottom: 12px;
+    overflow: hidden;
+}
+
+.accordion-button {
+    font-family: 'Poppins';
+    font-size: 12px;
+    font-weight: 600;
+    padding: 19px;
+    box-shadow: none !important;
+}
+
+.accordion-button:not(.collapsed) {
+    color: var(--primary);
+    background: #f2f8f4;
+}
+
+.accordion-body {
+    font-size: 11px;
+    color: var(--muted);
+    line-height: 1.8;
+}
+
+/* CTA */
+
+.cta-section {
+    background: var(--dark);
+    color: white;
+    text-align: center;
+    padding: 85px 20px;
+}
+
+.cta-section .section-label {
+    color: var(--accent);
+}
+
+.cta-section h2 {
+    max-width: 720px;
+    margin: auto;
+    font-size: clamp(29px, 5vw, 46px);
+    font-weight: 800;
+    line-height: 1.3;
+    letter-spacing: -1px;
+}
+
+.cta-section p {
+    color: #bdc9c3;
+    font-size: 12px;
+    line-height: 1.9;
+    max-width: 520px;
+    margin: 20px auto 28px;
+}
+
+/* FOOTER */
+
+footer {
+    background: #0d201c;
+    padding: 35px 0;
+    color: #aabbb3;
+    font-size: 11px;
+}
+
+footer strong {
+    color: white;
+}
+
+/* FLOATING WHATSAPP */
+
+.floating-wa {
+    position: fixed;
+    right: 22px;
+    bottom: 22px;
+    width: 53px;
+    height: 53px;
+    border-radius: 50%;
+    background: #25D366;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 27px;
+    z-index: 1000;
+    box-shadow: 0 4px 16px rgba(0,0,0,.2);
+    transition: .3s;
+}
+
+.floating-wa:hover {
+    color: white;
+    background: #1da851;
+    transform: scale(1.08);
+}
+
+.floating-wa::after {
+    content: "Chat WhatsApp";
+    position: absolute;
+    right: 64px;
+    background: var(--dark);
+    color: white;
+    padding: 9px 13px;
+    border-radius: 8px;
+    font-size: 10px;
+    font-weight: 600;
+    white-space: nowrap;
+    opacity: 0;
+    pointer-events: none;
+    transition: .3s;
+}
+
+.floating-wa:hover::after {
+    opacity: 1;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media(max-width: 768px) {
+    section {
+        padding: 65px 0;
+    }
+
+    .navbar {
+        padding: 12px 0;
+    }
+
+    .navbar-brand {
+        font-size: 19px;
+    }
+
+    .navbar-collapse {
+        padding: 15px 0 8px;
+    }
+
+    .nav-link {
+        margin: 0;
+        padding: 11px 0;
+    }
+
+    .hero {
+        min-height: 620px;
+        background-position: 58% center;
+    }
+
+    .hero-content {
+        padding-top: 100px;
+        padding-bottom: 55px;
+    }
+
+    .hero h1 {
+        font-size: clamp(37px, 9vw, 48px);
+        letter-spacing: -1.5px;
+    }
+
+    .hero p {
+        font-size: 12px;
+    }
+
+    .hero-features {
+        gap: 13px 17px;
+        margin-top: 30px;
+    }
+
+    .hero-features span {
+        font-size: 10px;
+    }
+
+    .scooter-image {
+        height: 155px;
+    }
+
+    .scooter-content {
+        padding: 15px;
+    }
+
+    .scooter-content h5 {
+        font-size: 13px;
+    }
+
+    .scooter-content p {
+        font-size: 10px;
+        min-height: 50px;
+    }
+
+    .scooter-info {
+        flex-wrap: wrap;
+        gap: 8px;
+        font-size: 9px;
+    }
+
+    .scooter-order {
+        font-size: 10px;
+        padding: 11px 5px;
+    }
+
+    .about-image {
+        height: 290px;
+    }
+
+    .about-content {
+        padding: 25px 3px 0;
+    }
+
+    .destination-card {
+        height: 235px;
+    }
+
+    .benefit-card {
+        padding: 22px 17px;
+    }
+
+    .step-card {
+        padding: 22px 16px;
+    }
+
+    .cta-section {
+        padding: 65px 18px;
+    }
+
+    .cta-section h2 {
+        font-size: clamp(28px, 7vw, 38px);
+    }
+
+    .floating-wa {
+        width: 50px;
+        height: 50px;
+        right: 16px;
+        bottom: 18px;
+        font-size: 25px;
+    }
+}
+
+@media(max-width: 380px) {
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    .scooter-info {
+        gap: 6px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar navbar-expand-lg fixed-top">
+<div class="container">
+
+    <a class="navbar-brand" href="#home">
+        MIA<span> RENTAL.</span>
+    </a>
+
+    <div class="d-flex align-items-center gap-2">
+
+        <!-- LANGUAGE SWITCHER -->
+        <button class="language-btn" id="languageToggle" type="button">
+            <i class="bi bi-globe2"></i>
+            <span id="languageLabel">ID</span>
+        </button>
+
+        <!-- HAMBURGER -->
+        <button class="navbar-toggler border-0 shadow-none"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarMenu">
+            <i class="bi bi-list fs-2"></i>
+        </button>
+
+    </div>
+
+    <div class="collapse navbar-collapse" id="navbarMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+
+            <li class="nav-item">
+                <a class="nav-link" href="#home"
+                   data-en="Home" data-id="Beranda">Home</a>
+            </li>
+
+            <li class="nav-item">
+                <a class="nav-link" href="#scooter"
+                   data-en="Our Scooters" data-id="Pilihan Motor">Our Scooters</a>
+            </li>
+
+            <li class="nav-item">
+                <a class="nav-link" href="#about"
+                   data-en="About Us" data-id="Tentang Kami">About Us</a>
+            </li>
+
+            <li class="nav-item">
+                <a class="nav-link" href="#destination"
+                   data-en="Destinations" data-id="Destinasi">Destinations</a>
+            </li>
+
+            <li class="nav-item ms-lg-3">
+                <a class="btn-primary-custom"
+                   href="https://wa.me/6282145917567"
+                   target="_blank"
+                   data-en="Booking Now"
+                   data-id="Pesan Sekarang">
+                   Booking Now
+                </a>
+            </li>
+
+        </ul>
+    </div>
+
+</div>
+</nav>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+<div class="container">
+<div class="hero-content">
+
+    <span class="hero-label"
+        data-en="EXPLORE NUSA PENIDA"
+        data-id="JELAJAHI NUSA PENIDA">
+        EXPLORE NUSA PENIDA
+    </span>
+
+    <h1 data-en="Explore The Island, <span>Ride Your Way.</span>"
+        data-id="Jelajahi Pulau, <span>Nikmati Perjalananmu.</span>">
+        Explore The Island,
+        <span>Ride Your Way.</span>
+    </h1>
+
+    <p data-en="Discover the beauty of Nusa Penida with Mia Rental. Enjoy your holiday and explore the island with comfortable scooter rides."
+       data-id="Temukan keindahan Nusa Penida bersama Mia Rental. Nikmati liburanmu dan jelajahi pulau dengan scooter yang nyaman.">
+        Discover the beauty of Nusa Penida with Mia Rental.
+        Enjoy your holiday and explore the island with comfortable scooter rides.
+    </p>
+
+    <a href="https://wa.me/6282145917567?text=Hello%20Mia%20Rental,%20I%20want%20to%20book%20a%20scooter."
+       class="btn-primary-custom"
+       target="_blank">
+        <i class="bi bi-whatsapp"></i>
+        <span data-en="Book Your Scooter" data-id="Pesan Motor Sekarang">Book Your Scooter</span>
+    </a>
+
+    <div class="hero-features">
+        <span><i class="bi bi-check-circle-fill"></i>
+            <span data-en="Easy Booking" data-id="Booking Mudah">Easy Booking</span>
+        </span>
+
+        <span><i class="bi bi-check-circle-fill"></i>
+            <span data-en="Comfortable Ride" data-id="Perjalanan Nyaman">Comfortable Ride</span>
+        </span>
+
+        <span><i class="bi bi-check-circle-fill"></i>
+            <span data-en="Explore Freely" data-id="Jelajah Bebas">Explore Freely</span>
+        </span>
+    </div>
+
+</div>
+</div>
+</section>
+
+<!-- SCOOTER COLLECTION -->
+
+<section class="scooter-section" id="scooter">
+<div class="container">
+
+    <div class="text-center mb-5">
+        <div class="section-label"
+            data-en="OUR SCOOTER COLLECTION"
+            data-id="KOLEKSI MOTOR KAMI">
+            OUR SCOOTER COLLECTION
+        </div>
+
+        <h2 class="section-title"
+            data-en="Choose Your Ride."
+            data-id="Pilih Motor Favoritmu.">
+            Choose Your Ride.
+        </h2>
+
+        <p class="section-desc mt-3"
+            data-en="Choose your favorite scooter and start exploring Nusa Penida."
+            data-id="Pilih motor favoritmu dan mulai menjelajahi Nusa Penida.">
+            Choose your favorite scooter and start exploring Nusa Penida.
+        </p>
+    </div>
+
+    <div class="row g-3">
+
+        <!-- SCOOTER 1 -->
+        <div class="col-6 col-lg-3">
+            <div class="scooter-card">
+                <img class="scooter-image"
+                    src="https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=600&q=80"
+                    alt="Honda Scoopy">
+
+                <div class="scooter-content">
+                    <h5>Honda Scoopy</h5>
+
+                    <p data-en="Stylish scooter for a relaxed island trip."
+                       data-id="Motor stylish untuk perjalanan santai di pulau.">
+                        Stylish scooter for a relaxed island trip.
+                    </p>
+
+                    <div class="scooter-info">
+                        <span><i class="bi bi-person"></i> 2 Seats</span>
+                        <span><i class="bi bi-gear"></i> Automatic</span>
+                    </div>
+
+                    <a class="scooter-order"
+                       href="https://wa.me/6282145917567?text=Hello%20Mia%20Rental,%20I%20want%20to%20rent%20Honda%20Scoopy.%20Please%20provide%20the%20price%20and%20availability."
+                       target="_blank"
+                       data-en="Order Now"
+                       data-id="Pesan Sekarang">
+                        Order Now <i class="bi bi-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- SCOOTER 2 -->
+        <div class="col-6 col-lg-3">
+            <div class="scooter-card">
+                <img class="scooter-image"
+                    src="https://images.unsplash.com/photo-1568772585407-9361f9bf3a87?auto=format&fit=crop&w=600&q=80"
+                    alt="Honda Vario">
+
+                <div class="scooter-content">
+                    <h5>Honda Vario</h5>
+
+                    <p data-en="Practical scooter for exploring the island."
+                       data-id="Motor praktis untuk menjelajahi pulau.">
+                        Practical scooter for exploring the island.
+                    </p>
+
+                    <div class="scooter-info">
+                        <span><i class="bi bi-person"></i> 2 Seats</span>
+                        <span><i class="bi bi-gear"></i> Automatic</span>
+                    </div>
+
+                    <a class="scooter-order"
+                       href="https://wa.me/6282145917567?text=Hello%20Mia%20Rental,%20I%20want%20to%20rent%20Honda%20Vario.%20Please%20provide%20the%20price%20and%20availability."
+                       target="_blank"
+                       data-en="Order Now"
+                       data-id="Pesan Sekarang">
+                        Order Now <i class="bi bi-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- SCOOTER 3 -->
+        <div class="col-6 col-lg-3">
+            <div class="scooter-card">
+                <img class="scooter-image"
+                    src="https://images.unsplash.com/photo-1558981403-c5f9899a28bc?auto=format&fit=crop&w=600&q=80"
+                    alt="Yamaha NMAX">
+
+                <div class="scooter-content">
+                    <h5>Yamaha NMAX</h5>
+
+                    <p data-en="Comfortable ride for your island adventure."
+                       data-id="Perjalanan nyaman untuk petualanganmu.">
+                        Comfortable ride for your island adventure.
+                    </p>
+
+                    <div class="scooter-info">
+                        <span><i class="bi bi-person"></i> 2 Seats</span>
+                        <span><i class="bi bi-gear"></i> Automatic</span>
+                    </div>
+
+                    <a class="scooter-order"
+                       href="https://wa.me/6282145917567?text=Hello%20Mia%20Rental,%20I%20want%20to%20rent%20Yamaha%20NMAX.%20Please%20provide%20the%20price%20and%20availability."
+                       target="_blank"
+                       data-en="Order Now"
+                       data-id="Pesan Sekarang">
+                        Order Now <i class="bi bi-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- SCOOTER 4 -->
+        <div class="col-6 col-lg-3">
+            <div class="scooter-card">
+                <img class="scooter-image"
+                    src="https://images.unsplash.com/photo-1449426468159-d96dbf08f19f?auto=format&fit=crop&w=600&q=80"
+                    alt="Honda Beat">
+
+                <div class="scooter-content">
+                    <h5>Honda Beat</h5>
+
+                    <p data-en="Simple and convenient for daily adventures."
+                       data-id="Sederhana dan praktis untuk perjalanan sehari-hari.">
+                        Simple and convenient for daily adventures.
+                    </p>
+
+                    <div class="scooter-info">
+                        <span><i class="bi bi-person"></i> 2 Seats</span>
+                        <span><i class="bi bi-gear"></i> Automatic</span>
+                    </div>
+
+                    <a class="scooter-order"
+                       href="https://wa.me/6282145917567?text=Hello%20Mia%20Rental,%20I%20want%20to%20rent%20Honda%20Beat.%20Please%20provide%20the%20price%20and%20availability."
+                       target="_blank"
+                       data-en="Order Now"
+                       data-id="Pesan Sekarang">
+                        Order Now <i class="bi bi-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="text-center mt-4">
+        <p class="section-desc mb-3"
+            data-en="Want to know the rental price and availability?"
+            data-id="Ingin mengetahui harga dan ketersediaan motor?">
+            Want to know the rental price and availability?
+        </p>
+
+        <a href="https://wa.me/6282145917567?text=Hello%20Mia%20Rental,%20I%20want%20to%20see%20the%20available%20scooters."
+           class="btn-primary-custom"
+           target="_blank">
+            <i class="bi bi-whatsapp"></i>
+            <span data-en="Ask for Availability" data-id="Tanyakan Ketersediaan">Ask for Availability</span>
+        </a>
+    </div>
+
+</div>
+</section>
+
+<!-- ABOUT -->
+
+<section class="about-section" id="about">
+<div class="container">
+<div class="row align-items-center g-4">
+
+    <div class="col-lg-6">
+        <img src="https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=1000&q=85"
+             class="about-image"
+             alt="Nusa Penida island">
+    </div>
+
+    <div class="col-lg-6">
+        <div class="about-content">
+
+            <div class="section-label"
+                data-en="ABOUT MIA RENTAL"
+                data-id="TENTANG MIA RENTAL">
+                ABOUT MIA RENTAL
+            </div>
+
+            <h2 class="section-title"
+                data-en="Your Journey, Our Scooter."
+                data-id="Perjalananmu, Scooter Kami.">
+                Your Journey, Our Scooter.
+            </h2>
+
+            <p class="section-desc mt-3"
+                data-en="Mia Rental Nusa Penida is here to make your holiday more convenient. Enjoy the freedom to explore beautiful destinations around the island with your favorite scooter."
+                data-id="Mia Rental Nusa Penida hadir untuk membuat liburanmu lebih praktis. Nikmati kebebasan menjelajahi berbagai destinasi indah di pulau ini dengan scooter favoritmu.">
+                Mia Rental Nusa Penida is here to make your holiday more convenient.
+            </p>
+
+            <div class="about-item">
+                <div class="about-icon"><i class="bi bi-scooter"></i></div>
+                <div>
+                    <h6 data-en="Comfortable Scooter" data-id="Scooter Nyaman">Comfortable Scooter</h6>
+                    <p data-en="Find the right scooter for your journey."
+                       data-id="Temukan scooter yang sesuai untuk perjalananmu.">
+                        Find the right scooter for your journey.
+                    </p>
+                </div>
+            </div>
+
+            <div class="about-item">
+                <div class="about-icon"><i class="bi bi-chat-dots"></i></div>
+                <div>
+                    <h6 data-en="Easy Communication" data-id="Komunikasi Mudah">Easy Communication</h6>
+                    <p data-en="Contact us directly for information and booking."
+                       data-id="Hubungi kami langsung untuk informasi dan pemesanan.">
+                        Contact us directly for information and booking.
+                    </p>
+                </div>
+            </div>
+
+            <div class="about-item">
+                <div class="about-icon"><i class="bi bi-geo-alt"></i></div>
+                <div>
+                    <h6 data-en="Explore Nusa Penida" data-id="Jelajahi Nusa Penida">Explore Nusa Penida</h6>
+                    <p data-en="Discover beautiful destinations with more flexibility."
+                       data-id="Temukan destinasi indah dengan lebih fleksibel.">
+                        Discover beautiful destinations with more flexibility.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</div>
+</div>
+</section>
+
+<!-- BENEFITS -->
+
+<section>
+<div class="container">
+
+    <div class="text-center mb-5">
+        <div class="section-label"
+            data-en="WHY CHOOSE US"
+            data-id="MENGAPA MEMILIH KAMI">
+            WHY CHOOSE US
+        </div>
+
+        <h2 class="section-title"
+            data-en="Why Mia Rental?"
+            data-id="Mengapa Mia Rental?">
+            Why Mia Rental?
+        </h2>
+
+        <p class="section-desc mt-3"
+            data-en="Make your island trip easier and more enjoyable."
+            data-id="Jadikan perjalananmu lebih mudah dan menyenangkan.">
+            Make your island trip easier and more enjoyable.
+        </p>
+    </div>
+
+    <div class="row g-3">
+
+        <div class="col-6 col-lg-3">
+            <div class="benefit-card">
+                <div class="benefit-icon"><i class="bi bi-lightning-charge"></i></div>
+                <h5 data-en="Easy Booking" data-id="Booking Mudah">Easy Booking</h5>
+                <p data-en="Book your scooter easily through WhatsApp."
+                   data-id="Pesan scooter dengan mudah melalui WhatsApp.">
+                    Book your scooter easily through WhatsApp.
+                </p>
+            </div>
+        </div>
+
+        <div class="col-6 col-lg-3">
+            <div class="benefit-card">
+                <div class="benefit-icon"><i class="bi bi-scooter"></i></div>
+                <h5 data-en="Great Choices" data-id="Pilihan Motor">Great Choices</h5>
+                <p data-en="Scooter options for your travel needs."
+                   data-id="Pilihan scooter untuk kebutuhan perjalananmu.">
+                    Scooter options for your travel needs.
+                </p>
+            </div>
+        </div>
+
+        <div class="col-6 col-lg-3">
+            <div class="benefit-card">
+                <div class="benefit-icon"><i class="bi bi-wallet2"></i></div>
+                <h5 data-en="Affordable" data-id="Harga Terjangkau">Affordable</h5>
+                <p data-en="Ask us about rental prices that suit your needs."
+                   data-id="Tanyakan harga rental sesuai kebutuhanmu.">
+                    Ask us about rental prices that suit your needs.
+                </p>
+            </div>
+        </div>
+
+        <div class="col-6 col-lg-3">
+            <div class="benefit-card">
+                <div class="benefit-icon"><i class="bi bi-map"></i></div>
+                <h5 data-en="Explore Freely" data-id="Jelajah Bebas">Explore Freely</h5>
+                <p data-en="Enjoy the experience of exploring the island."
+                   data-id="Nikmati pengalaman menjelajahi keindahan pulau.">
+                    Enjoy the experience of exploring the island.
+                </p>
+            </div>
+        </div>
+
+    </div>
+</div>
+</section>
+
+<!-- DESTINATIONS -->
+
+<section id="destination" class="pt-0">
+<div class="container">
+
+    <div class="mb-4">
+        <div class="section-label"
+            data-en="EXPLORE THE ISLAND"
+            data-id="JELAJAHI PULAU">
+            EXPLORE THE ISLAND
+        </div>
+
+        <h2 class="section-title"
+            data-en="Discover Nusa Penida."
+            data-id="Temukan Keindahan Nusa Penida.">
+            Discover Nusa Penida.
+        </h2>
+
+        <p class="section-desc mt-2"
+            data-en="Discover the beautiful destinations of Nusa Penida."
+            data-id="Temukan destinasi indah di Nusa Penida.">
+            Discover the beautiful destinations of Nusa Penida.
+        </p>
+    </div>
+
+    <div class="row g-3">
+
+        <div class="col-md-6">
+            <div class="destination-card">
+                <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=900&q=85"
+                     alt="Nusa Penida scenery">
+
+                <div class="destination-overlay">
+                    <div>
+                        <h5>Kelingking Beach</h5>
+                        <p data-en="Discover the iconic coastal view."
+                           data-id="Nikmati pemandangan pantai yang ikonik.">
+                            Discover the iconic coastal view.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="destination-card">
+                <img src="https://images.unsplash.com/photo-1516690561799-46d8f74f9abf?auto=format&fit=crop&w=900&q=85"
+                     alt="Tropical beach">
+
+                <div class="destination-overlay">
+                    <div>
+                        <h5 data-en="Beautiful Beaches" data-id="Pantai yang Indah">Beautiful Beaches</h5>
+                        <p data-en="Enjoy the tropical island experience."
+                           data-id="Nikmati pengalaman liburan di pulau tropis.">
+                            Enjoy the tropical island experience.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+</section>
+
+<!-- HOW TO RENT -->
+
+<section class="booking-section">
+<div class="container">
+
+    <div class="text-center mb-5">
+        <div class="section-label"
+            data-en="SIMPLE BOOKING PROCESS"
+            data-id="PROSES PEMESANAN MUDAH">
+            SIMPLE BOOKING PROCESS
+        </div>
+
+        <h2 class="section-title"
+            data-en="How To Rent?"
+            data-id="Bagaimana Cara Menyewa?">
+            How To Rent?
+        </h2>
+
+        <p class="section-desc mt-3"
+            data-en="Just a few steps to start your journey."
+            data-id="Hanya beberapa langkah untuk memulai perjalananmu.">
+            Just a few steps to start your journey.
+        </p>
+    </div>
+
+    <div class="row g-3">
+
+        <div class="col-6 col-lg-3">
+            <div class="step-card">
+                <div class="step-number">01</div>
+                <h5 data-en="Choose Scooter" data-id="Pilih Motor">Choose Scooter</h5>
+                <p data-en="Choose the scooter you want to rent."
+                   data-id="Pilih scooter yang ingin kamu sewa.">
+                    Choose the scooter you want to rent.
+                </p>
+            </div>
+        </div>
+
+        <div class="col-6 col-lg-3">
+            <div class="step-card">
+                <div class="step-number">02</div>
+                <h5 data-en="Contact Us" data-id="Hubungi Kami">Contact Us</h5>
+                <p data-en="Contact Mia Rental through WhatsApp."
+                   data-id="Hubungi Mia Rental melalui WhatsApp.">
+                    Contact Mia Rental through WhatsApp.
+                </p>
+            </div>
+        </div>
+
+        <div class="col-6 col-lg-3">
+            <div class="step-card">
+                <div class="step-number">03</div>
+                <h5 data-en="Confirm Booking" data-id="Konfirmasi Pesanan">Confirm Booking</h5>
+                <p data-en="Confirm your date, duration and rental price."
+                   data-id="Konfirmasi tanggal, durasi dan harga rental.">
+                    Confirm your date, duration and rental price.
+                </p>
+            </div>
+        </div>
+
+        <div class="col-6 col-lg-3">
+            <div class="step-card">
+                <div class="step-number">04</div>
+                <h5 data-en="Enjoy Your Trip" data-id="Nikmati Perjalanan">Enjoy Your Trip</h5>
+                <p data-en="Get ready to explore beautiful Nusa Penida!"
+                   data-id="Bersiaplah menjelajahi keindahan Nusa Penida!">
+                    Get ready to explore beautiful Nusa Penida!
+                </p>
+            </div>
+        </div>
+
+    </div>
+</div>
+</section>
+
+<!-- FAQ -->
+
+<section class="faq-section">
+<div class="container">
+<div class="row g-4">
+
+    <div class="col-lg-5">
+        <div class="section-label"
+            data-en="NEED MORE INFORMATION?"
+            data-id="BUTUH INFORMASI LEBIH LANJUT?">
+            NEED MORE INFORMATION?
+        </div>
+
+        <h2 class="section-title"
+            data-en="Frequently Asked Questions."
+            data-id="Pertanyaan yang Sering Diajukan.">
+            Frequently Asked Questions.
+        </h2>
+
+        <p class="section-desc mt-3"
+            data-en="Find answers to common questions before renting a scooter."
+            data-id="Temukan jawaban atas pertanyaan umum sebelum menyewa scooter.">
+            Find answers to common questions before renting a scooter.
+        </p>
+
+        <a href="https://wa.me/6282145917567"
+           class="btn-primary-custom mt-2"
+           target="_blank">
+            <i class="bi bi-whatsapp"></i>
+            <span data-en="Ask Us" data-id="Tanya Kami">Ask Us</span>
+        </a>
+    </div>
+
+    <div class="col-lg-7">
+        <div class="accordion" id="faqAccordion">
+
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#faq1"
+                        data-en="How can I book a scooter?"
+                        data-id="Bagaimana cara memesan scooter?">
+                        How can I book a scooter?
+                    </button>
+                </h2>
+
+                <div id="faq1" class="accordion-collapse collapse show"
+                    data-bs-parent="#faqAccordion">
+                    <div class="accordion-body"
+                        data-en="Choose your preferred scooter on this website and click Order Now to contact Mia Rental through WhatsApp."
+                        data-id="Pilih motor yang kamu inginkan pada website ini, lalu klik Pesan Sekarang untuk menghubungi Mia Rental melalui WhatsApp.">
+                        Choose your preferred scooter on this website and click Order Now to contact Mia Rental through WhatsApp.
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#faq2"
+                        data-en="How much is the rental price?"
+                        data-id="Berapa harga rental motor?">
+                        How much is the rental price?
+                    </button>
+                </h2>
+
+                <div id="faq2" class="accordion-collapse collapse"
+                    data-bs-parent="#faqAccordion">
+                    <div class="accordion-body"
+                        data-en="Rental prices depend on the scooter type and rental duration. Contact us for the latest prices."
+                        data-id="Harga rental bergantung pada tipe motor dan durasi penyewaan. Hubungi kami untuk mendapatkan informasi harga terbaru.">
+                        Rental prices depend on the scooter type and rental duration.
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#faq3"
+                        data-en="Can I choose my preferred scooter?"
+                        data-id="Apakah saya bisa memilih motor sendiri?">
+                        Can I choose my preferred scooter?
+                    </button>
+                </h2>
+
+                <div id="faq3" class="accordion-collapse collapse"
+                    data-bs-parent="#faqAccordion">
+                    <div class="accordion-body"
+                        data-en="Yes, you can ask for your preferred scooter. Availability will be confirmed by Mia Rental."
+                        data-id="Tentu, kamu dapat menanyakan tipe motor yang diinginkan. Ketersediaannya akan dikonfirmasi oleh Mia Rental.">
+                        Yes, you can ask for your preferred scooter.
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <h2 class="accordion-header">
+                    <button class="accordion-button collapsed"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#faq4"
+                        data-en="What documents do I need?"
+                        data-id="Dokumen apa saja yang diperlukan?">
+                        What documents do I need?
+                    </button>
+                </h2>
+
+                <div id="faq4" class="accordion-collapse collapse"
+                    data-bs-parent="#faqAccordion">
+                    <div class="accordion-body"
+                        data-en="Please contact Mia Rental to confirm the rental requirements before booking."
+                        data-id="Silakan hubungi Mia Rental untuk mendapatkan informasi persyaratan penyewaan sebelum melakukan pemesanan.">
+                        Please contact Mia Rental to confirm the rental requirements before booking.
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</div>
+</div>
+</section>
+
+<!-- FINAL CTA -->
+
+<section class="cta-section">
+<div class="container">
+
+    <div class="section-label"
+        data-en="READY TO EXPLORE?"
+        data-id="SIAP UNTUK MENJELAJAH?">
+        READY TO EXPLORE?
+    </div>
+
+    <h2 data-en="Your Nusa Penida Adventure Starts Here."
+        data-id="Petualangan Nusa Penidamu Dimulai di Sini.">
+        Your Nusa Penida Adventure Starts Here.
+    </h2>
+
+    <p data-en="Don't miss the experience of exploring Nusa Penida. Contact Mia Rental today and book your favorite scooter!"
+       data-id="Jangan lewatkan pengalaman menjelajahi Nusa Penida. Hubungi Mia Rental sekarang dan pesan scooter favoritmu!">
+        Don't miss the experience of exploring Nusa Penida.
+        Contact Mia Rental today and book your favorite scooter!
+    </p>
+
+    <a href="https://wa.me/6282145917567?text=Hello%20Mia%20Rental,%20I%20want%20to%20book%20a%20scooter."
+       class="btn-primary-custom"
+       target="_blank">
+        <i class="bi bi-whatsapp"></i>
+        <span data-en="Book Your Scooter Now" data-id="Pesan Motor Sekarang">Book Your Scooter Now</span>
+    </a>
+
+</div>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+<div class="container">
+<div class="row align-items-center gy-3">
+
+    <div class="col-md-6">
+        <strong>MIA RENTAL NUSA PENIDA.</strong>
+
+        <p class="mb-0 mt-2"
+            data-en="Your Journey, Our Scooter."
+            data-id="Perjalananmu, Scooter Kami.">
+            Your Journey, Our Scooter.
+        </p>
+    </div>
+
+    <div class="col-md-6 text-md-end">
+        <p class="mb-0">
+            © <span id="year"></span> Mia Rental.
+            <span data-en="All Rights Reserved." data-id="Hak Cipta Dilindungi.">
+                All Rights Reserved.
+            </span>
+        </p>
+    </div>
+
+</div>
+</div>
+</footer>
+
+<!-- FLOATING WHATSAPP -->
+
+<a href="https://wa.me/6282145917567?text=Hello%20Mia%20Rental,%20I%20want%20to%20ask%20about%20scooter%20rental."
+   class="floating-wa"
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="WhatsApp Mia Rental">
+    <i class="bi bi-whatsapp"></i>
+</a>
+
+<!-- JAVASCRIPT -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+
+// CURRENT YEAR
+document.getElementById('year').textContent = new Date().getFullYear();
+
+// LANGUAGE SYSTEM
+const languageToggle = document.getElementById('languageToggle');
+const languageLabel = document.getElementById('languageLabel');
+
+let currentLanguage = localStorage.getItem('mia_language') || 'en';
+
+function changeLanguage(language) {
+
+    currentLanguage = language;
+
+    // Change HTML language
+    document.documentElement.lang = language;
+
+    // Translate all elements
+    document.querySelectorAll('[data-en][data-id]').forEach(element => {
+
+        const translation = language === 'en'
+            ? element.getAttribute('data-en')
+            : element.getAttribute('data-id');
+
+        // Update content while preserving translated HTML
+        element.innerHTML = translation;
+
+    });
+
+    // Show next available language
+    languageLabel.textContent = language === 'en' ? 'ID' : 'EN';
+
+    // Button accessibility
+    languageToggle.setAttribute(
+        'aria-label',
+        language === 'en'
+            ? 'Switch to Indonesian'
+            : 'Switch to English'
+    );
+
+    // Save language preference
+    localStorage.setItem('mia_language', language);
+
+}
+
+// Language toggle
+languageToggle.addEventListener('click', function() {
+
+    const nextLanguage = currentLanguage === 'en' ? 'id' : 'en';
+
+    changeLanguage(nextLanguage);
+
+});
+
+// Initialize default language
+changeLanguage(currentLanguage);
+
+
+// CLOSE MOBILE NAVBAR AFTER CLICK
+document.querySelectorAll('.navbar .nav-link').forEach(link => {
+
+    link.addEventListener('click', function() {
+
+        const menu = document.getElementById('navbarMenu');
+
+        const collapse = bootstrap.Collapse.getInstance(menu);
+
+        if (collapse) {
+            collapse.hide();
+        }
+
+    });
+
+});
+
+</script>
+
+</body>
+</html>
